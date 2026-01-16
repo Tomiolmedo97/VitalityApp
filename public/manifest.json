@@ -1,0 +1,21 @@
+{
+  "name": "Vitality - Control de Salud",
+  "short_name": "Vitality",
+  "description": "Aplicación para control de hidratación y nutrición",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0891b2",
+  "theme_color": "#0891b2",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
